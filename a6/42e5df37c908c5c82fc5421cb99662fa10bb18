@@ -1,0 +1,34 @@
+output/array.js
+  h_1c92760764aff3 8-10
+output/array.js.map
+  h_1c92760764aff3 1
+output/object.d.ts
+  h_1c92760764aff3 1-2
+output/object.d.ts.map
+  h_1c92760764aff3 1
+output/object.js
+  h_1c92760764aff3 1-20
+output/object.js.map
+  h_1c92760764aff3 1
+output/tuple.d.ts
+  h_1c92760764aff3 1-2
+output/tuple.d.ts.map
+  h_1c92760764aff3 1
+output/tuple.js
+  h_1c92760764aff3 1-7
+output/tuple.js.map
+  h_1c92760764aff3 1
+package-lock.json
+  h_1c92760764aff3 2-3,5-11,15-17,19-25,27,31-33,35-41,43,47-49,51-57,59,63-65,67-73,75,79-81,83-89,91,95-97,99-105,107,111-113,115-121,123,127-129,131-137,139,143-145,147-153,155,159-161,163-169,171,175-177,179-185,187,191-193,195-201,203,207-209,211-217,219,223-225,227-233,235,239-241,243-249,251,255-257,259-265,267,271-273,275-281,283,287-289,291-297,299,303-305,307-313,315,319-321,323-329,331,335-337,339-345,347,352-359
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "a642e5df37c908c5c82fc5421cb99662fa10bb18",
+  "prompts": {},
+  "humans": {
+    "h_1c92760764aff3": {
+      "author": "Shweta Pal <shwetapal975@gmail.com>"
+    }
+  }
+}
