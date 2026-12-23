@@ -1,0 +1,14 @@
+object.ts
+  h_1c92760764aff3 1-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "36f42476282ef74f0b9bb4f6a4ad5de0f5726bfb",
+  "prompts": {},
+  "humans": {
+    "h_1c92760764aff3": {
+      "author": "Shweta Pal <shwetapal975@gmail.com>"
+    }
+  }
+}
