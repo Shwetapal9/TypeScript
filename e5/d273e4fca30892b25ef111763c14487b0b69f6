@@ -1,0 +1,16 @@
+package-lock.json
+  h_1c92760764aff3 3-5,10,12,17,19,24,26,31,33,38,40,45,47,52,54,59,61,66,68,73,75,80,82,87,89,94,96,101,103,108,110,115,117,122,124,129,131,136,138,143,145,150,152,157
+tuple.ts
+  h_1c92760764aff3 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "e5d273e4fca30892b25ef111763c14487b0b69f6",
+  "prompts": {},
+  "humans": {
+    "h_1c92760764aff3": {
+      "author": "Shweta Pal <shwetapal975@gmail.com>"
+    }
+  }
+}
